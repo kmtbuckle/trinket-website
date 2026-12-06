@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The rental fine print for your Trinket Mahj tablescape rental.">
+  <meta name="robots" content="noindex">
+  <title>Rental Fine Print | Trinket Mahj</title>
+  <link rel="stylesheet" href="/assets/trinket-header.css">
+  <style>
+    :root { --teal:#246477; --pink:#f9e6e6; --berry:#98194d; --navy:#102739; --gold:#b69354; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--teal); color:var(--navy); font:17px/1.65 Arial,sans-serif; }
+    main { padding:clamp(28px,5vw,64px) 18px; }
+    .agreement { position:relative; isolation:isolate; max-width:740px; margin:0 auto; padding:clamp(30px,7vw,64px) clamp(24px,7vw,72px); background:var(--pink); border-radius:36px; overflow-wrap:break-word; }
+    .agreement:before,.agreement:after { content:""; position:absolute; left:12px; right:12px; height:22px; background:radial-gradient(circle at 50% 100%,var(--teal) 0 13px,transparent 14px) repeat-x; background-size:44px 22px; pointer-events:none; }
+    .agreement:before { top:0; transform:rotate(180deg); }
+    .agreement:after { bottom:0; }
+    h1 { font:700 clamp(35px,6vw,58px)/1.1 Georgia,serif; letter-spacing:-.035em; color:var(--berry); margin:0 0 20px; }
+    .intro { color:var(--berry); font-size:clamp(17px,3vw,20px); margin:0 0 26px; }
+    .sparkles { color:var(--gold); font-size:25px; line-height:1; text-align:right; margin-bottom:10px; }
+    .rule { width:100%; height:8px; margin:0 0 26px; color:var(--teal); }
+    .terms p { margin:0 0 21px; }
+    .terms p:last-child { margin-bottom:0; }
+    .brand { display:block; width:140px; height:auto; margin:32px auto 0; }
+    footer { text-align:center; padding:0 18px 28px; color:#fff; font-size:14px; }
+    footer a { color:inherit; }
+    @media(max-width:480px) { body { font-size:16px; } main { padding:20px 12px 28px; } .agreement { border-radius:25px; padding:31px 23px 40px; } }
+    @media print { body { background:#fff; } main { padding:0; } .agreement { max-width:none; background:#fff; padding:15px; } .agreement:before,.agreement:after,.sparkles,.trinket-header,footer { display:none; } }
+  </style>
+</head>
+<body>
+  <header class="trinket-header">
+    <div class="trinket-header__inner">
+      <a class="trinket-header__logo" href="/"><img src="/assets/trinket-header-logo.png" alt="Trinket Mahj" width="645" height="210"></a>
+    </div>
+  </header>
+  <main>
+    <article class="agreement" aria-labelledby="rental-title">
+      <div class="sparkles" aria-hidden="true">✦ ✧ ✦</div>
+      <h1 id="rental-title">Rental Fine Print</h1>
+      <p class="intro">You're one step closer to a fabulous mahjong setup! Just give our little bit of fine print a read, and we'll get your pretty things ready for you. 💕</p>
+      <svg class="rule" viewBox="0 0 400 8" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="wave" width="20" height="8" patternUnits="userSpaceOnUse"><path d="M0 4 Q5 -2 10 4 T20 4" fill="none" stroke="currentColor" stroke-width="1.5"/></pattern></defs><rect width="400" height="8" fill="url(#wave)"/></svg>
+      <div class="terms">
+        <p>Your rental includes a complete mahjong setup for four players for three days. We'll confirm your goodies and pickup and return arrangements when you book.</p>
+        <p>Your rental is confirmed once you've agreed to our rental terms and paid your rental fee. Both need to be completed before pickup or delivery.</p>
+        <p>If you need to reschedule, we'll do our best to accommodate you. If you decide to cancel before pickup or delivery, that's sad, but we'll refund your rental fee.</p>
+        <p>Please take care of our pretty things as if they were your own. You're responsible for keeping everything safe throughout your rental.</p>
+        <p>Please return everything by our agreed date and time, or have everything ready for our agreed collection time, in the same condition you received it, with the exception of normal wear and tear.</p>
+        <p>Late returns without an agreed extension are subject to a $15 fee per additional day, per tablescape.</p>
+        <p>If anything goes missing or gets damaged beyond normal wear and tear, you'll be responsible for reasonable repair or replacement costs. We'll always document and discuss those costs with you before requesting payment.</p>
+      </div>
+      <img class="brand" src="/assets/trinket-header-logo.png" alt="Trinket Mahj" width="645" height="210">
+    </article>
+  </main>
+  <footer><a href="/">Trinket Mahj</a></footer>
+</body>
+</html>
