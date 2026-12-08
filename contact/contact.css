@@ -1,0 +1,35 @@
+.contact-page { background:#fffaf6; color:#102739; }
+.contact-intro { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); grid-template-areas:"intro portrait" "note portrait"; gap:0 clamp(32px,6vw,84px); padding-block:clamp(40px,6vw,80px); align-items:center; max-width:1060px; }
+.contact-intro__copy { grid-area:intro; align-self:end; }
+.contact-page h1,.contact-page h2 { font-family:var(--font-serif); line-height:1.12; letter-spacing:-.035em; }
+.contact-page h1 { font-size:clamp(48px,6vw,76px); color:#a51653; margin:0 0 28px; }
+.contact-intro p { margin:0 0 24px; }
+.contact-lead { font-size:clamp(21px,2.1vw,27px); line-height:1.45; }
+.contact-portrait { grid-area:portrait; width:100%; height:auto; border-radius:10px; }
+.contact-note { grid-area:note; align-self:start; padding-top:24px; }
+.contact-note h2 { font-size:clamp(25px,2.6vw,32px); color:#321b31; margin:0 0 18px; }
+.contact-note p { margin-bottom:8px; }
+.contact-email { color:#a51653; font-size:clamp(19px,2vw,24px); overflow-wrap:anywhere; }
+.contact-social { padding:64px 0 48px; border-block:1px solid #ead6de; background:#f9efe9; }
+.contact-social .container { max-width:960px; }
+.contact-social h2 { color:#321b31; font-size:clamp(32px,4vw,46px); text-align:center; max-width:690px; margin:0 auto 36px; }
+.contact-follow { text-align:center; margin:28px 0 0; }
+.contact-follow a { color:#a51653; }
+.contact-signup { padding-block:56px; }
+.contact-skip { position:absolute; top:8px; left:8px; transform:translateY(-160%); background:#fffaf6; padding:10px 16px; z-index:100; }
+.contact-skip:focus { transform:none; }
+.contact-page a:focus-visible { outline:3px solid #a51653; outline-offset:5px; }
+@media(max-width:700px) {
+ .contact-intro { grid-template-columns:minmax(0,1fr); grid-template-areas:"intro" "portrait" "note"; gap:28px; max-width:520px; }
+ .contact-intro__copy p:last-child { margin-bottom:0; }
+ .contact-note { padding-top:8px; }
+ .contact-social { padding-block:44px 36px; }
+ .contact-signup { padding-block:36px; }
+}
+/* Retain the required credit even when the hosted widget hides branding. */
+#curator-feed-default-feed-layout > .crt-logo.crt-tag {
+  display:block !important; visibility:visible !important; opacity:1 !important;
+  position:static !important; width:auto !important; height:auto !important;
+  font-size:12px !important; text-align:center; margin-top:16px;
+  color:#5c6578 !important;
+}

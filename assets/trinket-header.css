@@ -38,3 +38,9 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+/* Keep all navigation links accessible on narrow phones. */
+@media (max-width: 380px) {
+  .trinket-header__inner { flex-wrap: wrap; justify-content: center; }
+  .trinket-header nav { justify-content: center; flex-wrap: wrap; }
+}
